@@ -188,7 +188,7 @@ Language switching is available in the sidebar with persistent user preferences.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The original project code and documentation are licensed under [MITNC-1.0](LICENSE). Third-party assets and dependencies are outside that grant.
 
 ## 🔮 Roadmap
 
